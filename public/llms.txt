@@ -1,0 +1,17 @@
+# Conbal (conbal.us)
+
+> A lightweight content layer for publishing useful, page-aware moments, promotions, and announcements across every website you run.
+
+Canonical URL: https://conbal.us/
+Embed Loader: https://conbal.us/embed.js
+
+## Capabilities
+- Page-aware content balloon delivery via a single deferred script (`embed.js`)
+- Multi-site control room with draft/publish workflow and delivery analytics
+- Structured role budgets (`inline-note`, `section-break`, `grid-tile`, `aside-note`) and fixed-size placements
+
+## Key Pages
+- Home & Live Examples: https://conbal.us/
+- Control Room Sign In: https://conbal.us/admin/login.html
+- Privacy Policy: https://conbal.us/privacy
+- Sitemap: https://conbal.us/sitemap.xml
